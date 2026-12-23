@@ -5,7 +5,7 @@
 | Keterangan | Informasi |
 |---|---|
 | Nama | Adewidya Rafi Nandana |
-| NIM | **2405101057* |
+| NIM | **2405101057** |
 | Kelas | **5D** |
 | Program Studi | Teknik Informatika |
 | Universitas | Universitas PGRI Madiun |
@@ -153,6 +153,7 @@ Dokumentasi tampilan aplikasi tersedia pada folder:
 ```text
 screenshots/
 ```
+[Lihat](./screenshots/)
 
 Folder tersebut berisi tangkapan layar aplikasi CarFit yang menunjukkan tampilan dan fitur utama sistem.
 
