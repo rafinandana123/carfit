@@ -162,9 +162,3 @@ Folder tersebut berisi tangkapan layar aplikasi CarFit yang menunjukkan tampilan
 Source code aplikasi dapat diakses melalui:
 
 https://github.com/rafinandana123/carfit
-
-## 10. Penutup
-
-CarFit dikembangkan sebagai proyek pembelajaran dalam penerapan konsep pemrograman web, pengolahan database, serta integrasi frontend dan backend menggunakan PHP Native dan MySQL.
-
-Melalui proyek ini, diharapkan mahasiswa dapat memahami proses pengembangan aplikasi web secara terintegrasi, mulai dari perancangan antarmuka hingga pengelolaan data.
