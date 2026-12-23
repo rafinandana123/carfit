@@ -1,0 +1,5 @@
+config/config.local.php
+uploads/cars/*
+!uploads/cars/index.html
+*.bak
+*.bak2
